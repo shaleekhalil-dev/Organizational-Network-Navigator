@@ -1,0 +1,7 @@
+ONA Strategic Insights:
+   EmployeeID Department  Opinion_Leadership_Score
+1       Emp_1    Finance                     63.27
+15     Emp_13         IT                     63.27
+6      Emp_48      Sales                     59.18
+23     Emp_24  Marketing                     59.18
+13     Emp_39      Sales                     57.14
